@@ -1,3 +1,5 @@
+
+
 <h1 align="center">
   :judge: german_law_bot
 </h1>
@@ -59,6 +61,7 @@ BGB:
 * `data/`
   * `chroma/` - the persistent vector store lives here
   * `downloads/` - source files are stored here
+  * `history.db` - persistent history of bot interactions
 * `docs/` - demo gifs
 * `german_law_bot/`
   * `prompts/`
